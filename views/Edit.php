@@ -12,6 +12,7 @@ if(isset($_POST['update'])) {
 }
 ?>
 <h2>Edit Mahasiswa</h2>
+<link rel="stylesheet" href="../assets/style.css">
 <form method="POST">
     NIM: <input type="text" value="<?= $row['nim']; ?>" disabled><br><br>
     Nama: <input type="text" name="nama" value="<?= $row['nama']; ?>"><br><br>

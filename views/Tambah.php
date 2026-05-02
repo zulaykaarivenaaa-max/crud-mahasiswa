@@ -22,6 +22,7 @@ if(isset($_POST['simpan'])) {
 ?>
 
 <h2>Tambah Mahasiswa</h2>
+<link rel="stylesheet" href="../assets/style.css">
 
 <form method="POST" action="">
     <label>NIM :</label><br>

@@ -1,5 +1,6 @@
 <h2>Daftar Mahasiswa</h2>
 <a href="views/Tambah.php">Tambah Data</a><br><br>
+<link rel="stylesheet" href="assets/style.css">
 <table border="1" cellpadding="10" cellspacing="0">
     <tr>
         <th>NIM</th>
